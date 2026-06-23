@@ -1,0 +1,230 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    overflow-x: hidden;
+    background-color: #fafafa;
+}
+
+/*biar mlengkung*/
+img {
+    border-radius: 12px !important;
+}
+
+/*biar gada yg brbh*/
+
+/* biar g brbh */
+.card-detail-dark {
+    background-color: #262626;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px !important;
+    padding: 20px !important; /* ngecilin dr 30px */
+    margin-top: 25px !important;   /* ngsh jrk dr atas tombol */
+    margin-bottom: 25px !important;/* jarak k bawah*/
+}
+
+/* byr mlengkhung*/
+.card-detail-dark .card, 
+.card-detail-dark div[class*="card"] {
+    border-radius: 12px !important;
+    overflow: hidden;
+    margin-bottom: 15px !important;
+}
+
+/* ft di hobi */
+.custom-img-detail {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px !important;
+    margin-top: 15px !important;
+    margin-bottom: 10px !important;
+}
+
+
+/* biar navbr g brbh */
+.navbar, nav {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* tombol */
+.btn-category-dark, .hero .btn, .btn {
+    border-radius: 10px !important; /* byr sudut tumpl*/
+    padding: 12px 24px !important;  /* jarak tombol */
+    margin-top: 10px !important;    /* spas tombolny */
+    margin-bottom: 10px !important;
+}
+
+.btn-category-dark {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-category-dark:hover {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    border-color: #ffffff;
+}
+
+
+/* jarak aman biodat */
+section, .py-5 {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+}
+
+.section-title {
+    position: relative;
+    padding-bottom: 20px !important;
+    margin-top: 35px !important;
+    margin-bottom: 50px !important; /* ngasih jarak*/
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: #ffffff !important;
+}
+
+/* hero */
+.hero {
+    min-height: 100vh;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.title-hero {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.subtitle-hero {
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+    font-weight: 500;
+    color: #e0e0e0;
+}
+
+.hero .btn {
+    border-radius: 30px !important; /* Tombol heronya kapsul*/
+    margin-top: 30px !important;
+}
+
+.hero .btn:hover {
+    background-color: #ffffff;
+    color: #000000 !important;
+}
+
+/*profil*/
+.profile-frame {
+    width: 160px; 
+    height: 160px;
+    border-radius: 50% !important; /* biar ttp bulet */
+    padding: 6px;
+    background: linear-gradient(135deg, #555, #222);
+    display: inline-block;
+    margin-top: 45px !important;
+    margin-bottom: 45px !important;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50% !important;
+    border: 3px solid #1a1a1a;
+}
+
+.style-divider {
+    width: 50px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 30px auto !important;
+}
+
+/* tbel biodata */
+.table-responsive {
+    padding: 30px !important;
+    background: #ffffff;
+    border-radius: 14px !important; /* biar mlengkung */
+    margin-bottom: 45px !important;
+}
+
+.font-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0 !important;
+}
+
+.font-value {
+    font-size: 0.95rem;
+    padding-left: 10px;
+    color: #555555;
+}
+
+.custom-table tr {
+    border-bottom: 1px solid #f1f1f1 !important;
+}
+
+.custom-table tr:last-child {
+    border-bottom: none !important;
+}
+
+.custom-table td {
+    border: none !important;
+}
+
+
+/*bwt ngsih jarak, dan biar ga runcing*/
+
+/* 1. spasi*/
+#kontak, section.kontak-section { 
+    margin-top: 60px !important; /* biar g trllu deket */
+    padding-top: 40px !important;
+}
+
+/* 2.kontak jd tumpul */
+.form-control, input[type="text"], input[type="email"], textarea {
+    border-radius: 12px !important; /* biar jd tumpul*/
+    padding: 12px 15px !important;  /* ngasih jarak text biar rapih */
+    border: 1px solid #e0e0e0 !important;
+}
+
+/* biar tumpul */
+.form-container, div[class*="shadow"] {
+    border-radius: 16px !important; /* biar mlengkung */
+}
